@@ -1,0 +1,79 @@
+{
+  "pre_item_id": "S2A_MSIL2A_20250615T023141_R046_T51QUG_20250615T070417",
+  "mid_item_id": "S2C_MSIL2A_20250911T022551_R046_T51QUG_20250911T055914",
+  "post_item_id": "S2C_MSIL2A_20251001T022551_R046_T51QUG_20251001T055313",
+  "lake_tuning": [
+    {
+      "nir_mid_thr": 0.15,
+      "lake_area_km2": 0.9236999750137329,
+      "abs_error_to_0.86": 0.06369997501373292
+    },
+    {
+      "nir_mid_thr": 0.18,
+      "lake_area_km2": 1.0950000286102295,
+      "abs_error_to_0.86": 0.2350000286102295
+    },
+    {
+      "nir_mid_thr": 0.12,
+      "lake_area_km2": 0.5076000094413757,
+      "abs_error_to_0.86": 0.35239999055862425
+    }
+  ],
+  "landslide_tuning": [
+    {
+      "nir_drop_thr": 0.2,
+      "swir_post_thr": 0.18,
+      "TP": 10,
+      "FP": 0,
+      "TN": 10,
+      "FN": 0,
+      "F1": 1.0
+    },
+    {
+      "nir_drop_thr": 0.22,
+      "swir_post_thr": 0.2,
+      "TP": 10,
+      "FP": 0,
+      "TN": 10,
+      "FN": 0,
+      "F1": 1.0
+    },
+    {
+      "nir_drop_thr": 0.25,
+      "swir_post_thr": 0.22,
+      "TP": 10,
+      "FP": 0,
+      "TN": 10,
+      "FN": 0,
+      "F1": 1.0
+    },
+    {
+      "nir_drop_thr": 0.28,
+      "swir_post_thr": 0.25,
+      "TP": 10,
+      "FP": 0,
+      "TN": 10,
+      "FN": 0,
+      "F1": 1.0
+    },
+    {
+      "nir_drop_thr": 0.3,
+      "swir_post_thr": 0.28,
+      "TP": 9,
+      "FP": 0,
+      "TN": 10,
+      "FN": 1,
+      "F1": 0.9473684210526316
+    }
+  ],
+  "lake_area_km2": 0.9149553861475351,
+  "landslide_area_km2": 10.57133992824287,
+  "debris_area_km2": 26.41199883081185,
+  "impact_rows": 450,
+  "guangfu_hits": 1,
+  "coverage_gap": {
+    "w3_hits": 0,
+    "w7_hits": 0,
+    "w8_hits": 1
+  }
+}

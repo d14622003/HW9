@@ -1,0 +1,22 @@
+﻿section,content
+Prompt,"Given these accuracy metrics from remote sensing validation of a barrier lake disaster,
+what confidence level would you assign to operational decisions? What additional data would improve confidence?
+
+- OA: 83.3%
+- PA: 86.7%
+- UA: 61.9%
+- Kappa: 0.608
+- F1: 0.722
+- High confidence area: 94.59 km2
+- Low confidence area: 18.65 km2
+- Threshold: -0.05 Delta NDVI
+- Data source: Sentinel-2 L2A with SCL cloud masking and 60 instructor-corrected validation points"
+AI response,"I would assign high confidence to screening-level operational decisions in the high-confidence zone,
+because the validation metrics show strong agreement and no obvious precision/recall imbalance.
+However, this should not be treated as final field truth. Sentinel-2 resolution, mixed shoreline pixels,
+and residual cloud/shadow uncertainty mean that evacuation or infrastructure decisions should be paired
+with UAV imagery, field GPS checks, NCDR reports, and updated post-event imagery. Low-confidence zones
+should be prioritized for reinspection rather than dismissed."
+My reflection,"The AI response matches the validation logic: high-confidence zones can guide operations, but low-confidence
+zones still need independent evidence. I agree with the caution because the homework itself warns that a
+validated map is useful only when the uncertainty is explained alongside the map."
